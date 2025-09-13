@@ -1,0 +1,23 @@
+Perfect 👍 Here’s the **requirements.txt** for your Spam Email Detection project:
+
+---
+
+### 📦 requirements.txt
+
+```
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+wordcloud
+```
+
+---
+
+pip install -r requirements.txt
+
+
+and all dependencies will be installed automatically ✅
+
+
